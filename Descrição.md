@@ -24,4 +24,4 @@ Nossos bebês  :heart:
 
 **Josh**
 
-![](https://i.imgur.com/va8z5oF.jpg)
+![](https://i.imgur.com/ursE96Y.jpg)
