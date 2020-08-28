@@ -1,7 +1,7 @@
-A empresa Paws Seasons se trata de um hotel para pets, com o intuito de ser uma opção para deixá-los com profissionais capacitados para atender todas as necessidades e proporcionar um maior conforto e segurança e toda diversão que o seu melhor amigo merece.
+A empresa Paws Seasons se trata de um hotel para pets, onde você pode deixá-los com profissionais capacitados para atender todas as necessidades e proporcionar um maior conforto, segurança e toda diversão que o seu melhor amigo merece.
 
 O hotel funciona em sistema de diárias ou temporadas, sendo que fica a critério do cliente as datas que deseja hospedar seu animalzinho.
 
-Aceitamos cachorros e gatos de todas raças!
+Aceitamos cachorros e gatos de todas raças! Nossos preços variam de acordo com porte e espécie.
 
-Ficamos aberto para visitas todos os dias das 10h às 18h, 
+Ficamos abertos para visitas todos os dias das 10h às 18h, então sintam-se a vontade para vir conhecer e ver seu pet.
