@@ -7,4 +7,4 @@ Bacharel em química com atribuições tecnológicas pela Universidade Presbiter
 
 ### Rebecca Mello
 
-Graduanda em Ciência da Computação pela Faculdade de Computação e Informática da Universidade Presbiteriana Mackenzie. Aluna pesquisadora do projeto Mack Precedentes - Observatório Mackenzie de Precedentes, aprovado pelo MackPesquisa, e aluna voluntária do projeto SELI - Smart Ecosystem for Learning and Inclusion, aprovado pela FAPESP.
+Graduanda em Ciência da Computação pela Faculdade de Computação e Informática da Universidade Presbiteriana Mackenzie. Aluna pesquisadora do projeto Mack Precedentes - Observatório Mackenzie de Precedentes, aprovado pelo MackPesquisa, e aluna voluntária do projeto SELI - Smart Ecosystem for Learning and Inclusion, aprovado pela FAPESP. Em 2019 ministrou aulas de programação em Python para alunos do Ensino Médio do Colégio Mackenzie no programa CalcMack, além de atuar voluntariamente na área de mídias sociais fazendo design de layout.
