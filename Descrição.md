@@ -4,7 +4,7 @@ O hotel funciona em sistema de diárias ou temporadas, sendo que fica a critéri
 
 Aceitamos cachorros e gatos de todas raças! Nossos preços variam de acordo com porte e espécie.
 
-Ficamos abertos para visitas todos os dias das 10h às 18h, então sintam-se a vontade para vir conhecer e ver seu pet.
+Ficamos abertos para visitas todos os dias das 10h às 18h, então sintam-se a vontade para vir nos conhecer e ver seu pet.
 
 
 --------------------------
