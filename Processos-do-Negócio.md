@@ -1,5 +1,5 @@
 ### Cadastro de Cliente ###
-
+![](https://i.imgur.com/T7JEURj.png)
 ----------------------------------------
 ### Agendamento ###
 
@@ -7,6 +7,8 @@
 ---------------------------------
 ### Cancelamento ###
 
+----------------------------------
 ### Adiamento ###
-
+![](https://i.imgur.com/TNW44ig.png)
+------------------------------------
 ### Mudança de Cuidador ###
