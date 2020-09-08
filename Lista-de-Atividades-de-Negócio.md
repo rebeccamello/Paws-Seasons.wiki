@@ -4,7 +4,8 @@
 * Preenche formulário para agendar a estadia do seu animal no hotel;
 * Solicita o cancelamento do agendamento;
 * Solicita o adiamento da estadia;
-* Consulta informações do seu agendamento.
+* Consulta informações do seu agendamento;
+* Modifica informações de perfil.
 
 ## Gerente
 * Administra a parte financeira;
