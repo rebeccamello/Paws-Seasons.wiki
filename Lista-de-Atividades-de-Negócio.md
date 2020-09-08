@@ -15,6 +15,6 @@
 * É notificado dos dias e animais que cuidará.
 
 ## Sistema
-* Atualiza o banco de dados;
+* Atualiza o banco de dados; 
 * Notifica os atores das ações;
 * Aprova ou recusa pedidos de cancelamento e de adiamentos das estadias, de acordo com a data da solicitação;
