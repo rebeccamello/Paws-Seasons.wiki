@@ -5,6 +5,13 @@ Cliente se cadastra no site
 
 ----------------------------------------
 
+## Cadastro de cuidador
+Gerente cadastra um novo cuidador.
+
+![](https://i.imgur.com/zQAcz0Y.png)
+
+---------------------------------------
+
 ## Agendamento ##
 Cliente faz uma reserva
 
