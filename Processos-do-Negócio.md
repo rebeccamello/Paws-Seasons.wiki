@@ -8,7 +8,7 @@ Cliente se cadastra no site
 ## Agendamento ##
 Cliente faz uma reserva
 
-![](https://i.imgur.com/owk9195.png)
+![](https://i.imgur.com/mvy8RvI.png)
 
 ---------------------------------
 
