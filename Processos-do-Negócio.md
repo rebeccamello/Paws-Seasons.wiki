@@ -41,6 +41,6 @@ Gerente deseja mudar o(s) cuidador(es) de um agendamento
 ---------------
 
 ## Mudanças no perfil
-Cliente, gerente e cuidador pode atualizar informações do seu perfil. Caso a senha de login seja alterada, o sistema deve verificar se a nova senha está de acordo com as regras pré-determinadas 
+Cliente, gerente e cuidador podem atualizar informações do seu perfil. Caso a senha de login seja alterada, o sistema deve verificar se a nova senha está de acordo com as regras pré-determinadas 
 
 ![](https://i.imgur.com/QgpF3SO.png)
