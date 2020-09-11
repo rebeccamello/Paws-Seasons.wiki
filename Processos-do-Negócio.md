@@ -37,3 +37,10 @@ Cliente deseja mudar a data de sua reserva
 Gerente deseja mudar o(s) cuidador(es) de um agendamento
 
 ![](https://i.imgur.com/W2LbElW.png)
+
+---------------
+
+## Mudanças no perfil
+Cliente, gerente e cuidador pode atualizar informações do seu perfil. Caso a senha de login seja alterada, o sistema deve verificar se a nova senha está de acordo com as regras pré-determinadas 
+
+![](https://i.imgur.com/QgpF3SO.png)
