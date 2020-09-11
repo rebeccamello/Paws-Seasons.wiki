@@ -10,11 +10,16 @@
 ## Gerente
 * Administra a parte financeira;
 * Atribui cuidadores a um determinado agendamento;
-* Pode modificar o cuidador para determinado animal;
-* Cadastra cuidadores.
+* Pode modificar o cuidador para determinado agendamento;
+* Faz seu cadastro;
+* Cadastra cuidadores;
+* Consulta informações de todos agendamentos;
+* Modifica informações de perfil.
 
 ## Cuidador
-* É notificado dos dias e animais que cuidará.
+* É notificado dos dias e animais que cuidará;
+* Consulta informações de agendamentos de que cuidará;
+* Modifica informações de perfil.
 
 ## Sistema
 * Atualiza o banco de dados; 
