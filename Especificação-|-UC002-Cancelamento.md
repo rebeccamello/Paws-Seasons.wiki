@@ -14,11 +14,11 @@ Aluna: Rebecca Mello
 
 -----------
 
-## Fluxo Alternativo - Passo 5 - Pedido de cancelamento realizado com menos de três dias de antecedência à reserva inicial ###
+### Fluxo Alternativo - Passo 5 - Pedido de cancelamento realizado com menos de três dias de antecedência à reserva inicial ###
 
 ![](https://i.imgur.com/uIiVnL3.png)
 
 ---------
 
-## Processo de negócio ###
+### Processo de negócio ###
 ![](https://i.imgur.com/7eO0DkO.png)
