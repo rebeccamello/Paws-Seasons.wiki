@@ -15,21 +15,21 @@ Gerente cadastra um novo cuidador.
 ## Agendamento ##
 Cliente faz uma reserva
 
-![](https://i.imgur.com/g3Aq1jb.png)
+![](https://i.imgur.com/BxIqTQ8.png)
 
 ---------------------------------
 
 ## Cancelamento ##
 Cliente deseja cancelar a reserva
 
-![](https://i.imgur.com/cx9lzFR.png)
+![](https://i.imgur.com/7eO0DkO.png)
 
 ----------------------------------
 
 ## Adiamento ##
 Cliente deseja mudar a data de sua reserva
 
-![](https://i.imgur.com/TNW44ig.png)
+![](https://i.imgur.com/UszBKXd.png)
 
 ------------------------------------
 
