@@ -1,5 +1,7 @@
 
 
-## Casos de Solicitação de Agendamento - Visão do cliente ## 
+### Casos de Solicitação de Agendamento - Visão do cliente ### 
+![](https://i.imgur.com/V6hHgYm.png)
 
-## Fluxo Principal ## 
+### Fluxo Principal ###
+![](https://i.imgur.com/lmoFnhk.png) 
