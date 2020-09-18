@@ -1,5 +1,0 @@
-## Agendamento ## 
-
-## Cancelamento ## 
-
-## Adiamento ## 
