@@ -1,3 +1,6 @@
+Especificação do processo de Cancelamento de agendamento
+Aluna: Rebecca Mello
+
 ## Casos de Cancelamento de agendamento - Visão do cliente ##
 
 ![](https://i.imgur.com/AsP59AD.png)
@@ -17,4 +20,4 @@
 ---------
 
 ## Processo de negócio
-![](
+![](https://i.imgur.com/7eO0DkO.png)
