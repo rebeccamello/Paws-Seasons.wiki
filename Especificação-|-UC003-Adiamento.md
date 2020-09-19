@@ -28,6 +28,6 @@ Aluna: Nathalia do Valle Papst
 
 ### Fluxo Alternativo - Passo 5 - Pedido de adiamento realizado com menos de três dias de antecedência à reserva inicial ###
 
-![](https://imgur.com/ZgtlMDa)
+![](https://imgur.com/ZgtlMDa.png)
 
 ----------
