@@ -1,1 +1,1 @@
-Caso de especificação: Adiamento
+Especificação do caso de uso de adiamento de um agendamento.
