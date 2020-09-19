@@ -1,1 +1,1 @@
-Especificação do caso de uso de adiamento de um agendamento.
+Especificação do processo de Adiamento de um agendamento.
