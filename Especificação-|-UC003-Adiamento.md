@@ -22,7 +22,7 @@ Aluna: Nathalia do Valle Papst
 
 ### Fluxo Alternativo - Passo 9 - Gerente atribui um novo cuidador para a nova data ###
 
-![](https://imgur.com/undefined.png)
+![](https://imgur.com/ZlhV3z2.png)
 
 ----------
 
