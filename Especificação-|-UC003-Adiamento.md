@@ -10,6 +10,6 @@ Aluna: Nathalia do Valle Papst
 
 ### Casos de Adiamento do agendamento - Visão do cliente ###
 
-![](https://imgur.com/a/Y67Lu2J)
+![](https://imgur.com/a/Y67Lu2J.png)
 
 ----------
