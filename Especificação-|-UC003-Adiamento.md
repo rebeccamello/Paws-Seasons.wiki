@@ -16,13 +16,13 @@ Aluna: Nathalia do Valle Papst
 
 ### Fluxo Principal ###
 
-![](https://imgur.com/72fgTfV.png)
+![](https://imgur.com/SzmRacR.png)
 
 ----------
 
 ### Fluxo Alternativo - Passo 9 - Gerente atribui um novo cuidador para a nova data ###
 
-![](https://imgur.com/ZlhV3z2.png)
+![](https://imgur.com/VAJJZfv.png)
 
 ----------
 
