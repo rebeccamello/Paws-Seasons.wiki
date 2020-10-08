@@ -1,6 +1,6 @@
 Especificação do processo de atribuição ou mudança de cuidador de determinado agendamento.
 
-![](https://i.imgur.com/5ksbOBb.png)
+![](https://i.imgur.com/fXbof9v.png)
 
 ------------
 ## Casos de Atribuição de cuidador - Visão do gerente
