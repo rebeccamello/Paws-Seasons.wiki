@@ -12,6 +12,6 @@ Aluna: Caroline Taus
 ----------
 
 ### Fluxo Principal ###
-![](https://i.imgur.com/Vpnj8Rv.png) 
+![](https://i.imgur.com/SlTJdcr.png) 
 
 ----------
