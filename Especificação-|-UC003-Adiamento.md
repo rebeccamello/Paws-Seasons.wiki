@@ -3,13 +3,13 @@ Especificação do processo de Adiamento de um agendamento.
 Aluna: Nathalia do Valle Papst
 
 
-![](https://i.imgur.com/UszBKXd.png)
+![](https://i.imgur.com/9dLKwLo.png)
 
 ----------
 
 ### Casos de Adiamento do agendamento - Visão do cliente ###
 
-![](https://imgur.com/42MFllm.png)
+![](https://i.imgur.com/rmzU3B7.png)
 
 ----------
 
