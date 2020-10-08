@@ -15,16 +15,12 @@ Aluna: Nathalia do Valle Papst
 
 ### Fluxo Principal ###
 
-![](https://imgur.com/SzmRacR.png)
-
-----------
-
-![](https://imgur.com/w39qQn1.png)
+![](https://i.imgur.com/YMb1vdb.png)
 
 ----------
 
 ### Fluxo Alternativo - Passo 5 - Pedido de adiamento realizado com menos de três dias de antecedência à reserva inicial ###
 
-![](https://imgur.com/ZgtlMDa.png)
+![](https://i.imgur.com/qIUmmAw.png)
 
 ----------
