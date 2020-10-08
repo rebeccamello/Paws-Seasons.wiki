@@ -2,7 +2,7 @@ Especificação do processo de Cancelamento de agendamento
 
 Aluna: Rebecca Mello
 
-### Processo de negócio ###
+
 ![](https://i.imgur.com/7eO0DkO.png)
 
 ----------
