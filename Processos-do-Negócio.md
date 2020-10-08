@@ -8,7 +8,7 @@ Gerente contrata um novo cuidador.
 ## Agendamento ##
 Cliente faz uma reserva
 
-![](https://i.imgur.com/7JkWGEo.png)
+![](https://i.imgur.com/nIXLbmt.png)
 
 ---------------------------------
 
