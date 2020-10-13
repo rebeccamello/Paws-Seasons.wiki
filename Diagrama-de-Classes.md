@@ -25,7 +25,7 @@ Classe-filha de Pessoa, portanto herda seus atributos e métodos. Além disso, p
 * _Consulta_todos_agend()_, para que o gerente possa consultar informações sobre todos os agendamentos do negócio;
 * _Atribui_cuidad()_, para que o gerente possa atribuir um ou mais cuidadores a um determinado agendamento;
 * _Modifica_cuidad()_, para que o gerente possa modificar o(s) cuidador(es) atribuído(s) a um agendamento;
-*_Faz_reembolso()_, para que o gerente possa reembolsar (quando aprovado pelo sistema) clientes que solicitaram o cancelamento de seus agendamentos;
+* _Faz_reembolso()_, para que o gerente possa reembolsar (quando aprovado pelo sistema) clientes que solicitaram o cancelamento de seus agendamentos;
 * _Confirmar_pag()_, para que o gerente confirme o pagamento realizado pelo cliente.
 
 ### Classe Cuidador ###
