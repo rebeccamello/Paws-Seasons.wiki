@@ -4,6 +4,7 @@
 * Solicita o cancelamento do agendamento;
 * Solicita o adiamento da estadia;
 * Consulta informações do seu agendamento;
+* Faz pagamento;
 * Modifica informações de perfil.
 
 ## Gerente
