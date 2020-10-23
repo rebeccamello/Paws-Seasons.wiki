@@ -7,11 +7,27 @@ Aluna: Caroline Taus
 ----------
 
 ### Casos de Solicitação de Agendamento - Visão do cliente ###
-![](https://i.imgur.com/z811mRF.png)
+
+|     | Agendamento |
+|---- | ----------- |
+|Identificador | UC001 |
+|Atores | Principal: Cliente <br>Secundário: Gerente |
+|Sumário | Permitir que o ciente agende uma reserva no hotel para seu animal  |
+|Complexidade | Baixa |
+|Pré-Condições | Formulário de agendamento deve ser exibido |
+|Pós-Condições | Informações de agendamento são armazenadas;<br>Gerente e cliente são notificados.  |
+|Ponto de Inclusão | Não há |
+|Ponto de Extensão | Não há |
+
 
 ----------
 
 ### Fluxo Principal ###
-![](https://i.imgur.com/SlTJdcr.png) 
+
+|Ações do Ator | Ações do Sistema |
+|---- | ----------- |
+|1- Cliente providencia informações; | 2- Sistema exibe datas e horários disponíveis; |
+|3- Cliente escolhe período de estadia (data e horário de início e fim); | 4- Sistema armazena informações de agendamento;<br>5- Sistema notifica gerente do agendamento; <br>6- Sistema notifica cliente do sucesso do agendamento. |
+
 
 ----------
