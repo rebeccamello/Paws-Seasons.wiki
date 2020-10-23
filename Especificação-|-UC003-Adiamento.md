@@ -3,7 +3,7 @@ Especificação do processo de Adiamento de um agendamento.
 Aluna: Nathalia do Valle Papst
 
 
-![](https://i.imgur.com/9dLKwLo.png)
+![](https://https://imgur.com/U6BB4I7.png)
 
 ----------
 
