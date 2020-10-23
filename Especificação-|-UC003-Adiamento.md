@@ -12,11 +12,9 @@ Aluna: Nathalia do Valle Papst
 |             |            Adiamento           |
 |-------------|--------------------------------|
 |Identificador|              UC003             |
-|-------------|--------------------------------|
 |    Nome     |            Adiamento           |
-|-------------|--------------------------------|
-|   Atores    | Principal: Cliente
-                Secundário: Gerente e Cuidador |
+|   Atores    | Principal: Cliente             |
+|             | Secundário: Gerente e Cuidador |
 
 ![](https://i.imgur.com/rmzU3B7.png)
 
