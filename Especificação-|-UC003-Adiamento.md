@@ -15,25 +15,37 @@ Aluna: Nathalia do Valle Papst
 | Identificador |                          UC003                         |
 |     Nome      |                        Adiamento                       |
 |    Atores     | Principal: Cliente <br> Secundário: Gerente e Cuidador | 
-|    Sumário    | Permitir que o cliente adie um agendamento previamente realizado |
+|    Sumário    | Permitir que o cliente adie um agendamento previamente realizado. |
 |  Complexidade |                          Média                         |
-| Pré-condições | Cliente deve já ter feito um agendamento para seu animal e consultado suas informações |
-| Pós-condições | Informações da nova data do agendamento são armazenadas. <br> Gerente e cuidadores são notificados |
-| Pontos de inclusão | Não há |
-| Pontos de extensão | Não há |
+| Pré-Condições | Cliente deve já ter feito um agendamento para seu animal e consultado suas informações. |
+| Pós-Condições | Informações da nova data do agendamento são armazenadas. <br> Gerente e cuidadores são notificados. |
+| Pontos de Inclusão | Não há |
+| Pontos de Extensão | Não há |
 
 <br>
 
 ----------
 
 ### Fluxo Principal ###
+<br>
 
-![](https://i.imgur.com/YMb1vdb.png)
+| Ações do Ator | Ações do Sistema |
+|---------------|------------------|
+| 1 - Cliente consulta agendamento feito; | 2 - Sistema exibe as informações do agendamento; |
+| 3 - Cliente solicita o adiamento; | 4 - Sistema verifica se o pedido de adiamento é possível; <br> 5 - Sistema exibe as datas disponíveis para o adiamento; |
+| 6 - Cliente escolhe uma nova data; | 7 - Sistema atualiza o banco com as novas informações; <br> 8 - Sistema notifica o gerente e cuidador da mudança; <br> 9 - Sistema notifica o cliente que o adiamento foi possível;
+
+<br>  
 
 ----------
 
-### Fluxo Alternativo - Passo 5 - Pedido de adiamento realizado com menos de três dias de antecedência à reserva inicial ###
+### Fluxo Alternativo - Passo 5 - Pedido de adiamento não é possível ###
+<br>
 
-![](https://i.imgur.com/qIUmmAw.png)
+| Ações do Ator | Ações do Sistema |
+|---------------|------------------|
+|               | 5 - Sistema notifica o cliente que o adiamento não é possível |
+
+<br>
 
 ----------
