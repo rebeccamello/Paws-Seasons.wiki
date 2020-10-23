@@ -9,6 +9,15 @@ Aluna: Nathalia do Valle Papst
 
 ### Casos de Adiamento do agendamento - Visão do cliente ###
 
+|             |            Adiamento           |
+|-------------|--------------------------------|
+|Identificador|              UC003             |
+|-------------|--------------------------------|
+|    Nome     |            Adiamento           |
+|-------------|--------------------------------|
+|   Atores    | Principal: Cliente
+                Secundário: Gerente e Cuidador |
+
 ![](https://i.imgur.com/rmzU3B7.png)
 
 ----------
