@@ -2,7 +2,8 @@ Especificação do processo de Agendamento
 
 Aluna: Caroline Taus
 
-![](https://i.imgur.com/HGfh0Yl.png)
+
+![](https://i.imgur.com/0noh6tw.jpg)
 
 ----------
 
@@ -26,7 +27,7 @@ Aluna: Caroline Taus
 
 |Ações do Ator | Ações do Sistema |
 |---- | ----------- |
-|1- Cliente providencia informações; | 2- Sistema exibe datas e horários disponíveis; |
+|1- Cliente providencia informações sobre seu animal; | 2- Sistema exibe datas e horários disponíveis; |
 |3- Cliente escolhe período de estadia (data e horário de início e fim); | 4- Sistema armazena informações de agendamento;<br>5- Sistema notifica gerente do agendamento; <br>6- Sistema notifica cliente do sucesso do agendamento. |
 
 
