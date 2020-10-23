@@ -32,8 +32,8 @@ Aluna: Nathalia do Valle Papst
 | Ações do Ator | Ações do Sistema |
 |---------------|------------------|
 | 1 - Cliente consulta agendamento feito; | 2 - Sistema exibe as informações do agendamento; |
-| 3 - Cliente solicita o adiamento; | 4 - Sistema verifica se o pedido de adiamento é possível; <br> 5 - Sistema exibe as datas disponíveis para o adiamento; |
-| 6 - Cliente escolhe uma nova data; | 7 - Sistema atualiza o banco com as novas informações; <br> 8 - Sistema notifica o gerente e cuidador da mudança; <br> 9 - Sistema notifica o cliente que o adiamento foi possível;
+| 3 - Cliente solicita o adiamento; | 4 - Sistema verifica se o pedido de adiamento é possível; <br><br> 5 - Sistema exibe as datas disponíveis para o adiamento; |
+| 6 - Cliente escolhe uma nova data; | 7 - Sistema atualiza o banco com as novas informações; <br><br> 8 - Sistema notifica o gerente e cuidador da mudança; <br><br> 9 - Sistema notifica o cliente que o adiamento foi possível;
 
 <br>  
 
