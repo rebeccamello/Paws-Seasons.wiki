@@ -9,6 +9,7 @@ Aluna: Nathalia do Valle Papst
 
 ### Casos de Adiamento do agendamento - Visão do cliente ###
 
+
 |               |                        Adiamento                       |
 |---------------|--------------------------------------------------------|
 | Identificador |                          UC003                         |
@@ -20,6 +21,7 @@ Aluna: Nathalia do Valle Papst
 | Pós-condições | Informações da nova data do agendamento são armazenadas. <br> Gerente e cuidadores são notificados |
 | Pontos de inclusão | Não há |
 | Pontos de extensão | Não há |
+
 
 ----------
 
