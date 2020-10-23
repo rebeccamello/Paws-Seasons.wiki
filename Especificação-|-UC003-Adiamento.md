@@ -21,8 +21,6 @@ Aluna: Nathalia do Valle Papst
 | Pontos de inclusão | Não há |
 | Pontos de extensão | Não há |
 
-![](https://i.imgur.com/rmzU3B7.png)
-
 ----------
 
 ### Fluxo Principal ###
