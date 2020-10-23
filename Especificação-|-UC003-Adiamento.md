@@ -8,7 +8,7 @@ Aluna: Nathalia do Valle Papst
 ----------
 
 ### Casos de Adiamento do agendamento - Visão do cliente ###
-
+<br>
 
 |               |                        Adiamento                       |
 |---------------|--------------------------------------------------------|
@@ -22,7 +22,7 @@ Aluna: Nathalia do Valle Papst
 | Pontos de inclusão | Não há |
 | Pontos de extensão | Não há |
 
-
+<br>
 ----------
 
 ### Fluxo Principal ###
