@@ -12,7 +12,7 @@ Aluna: Caroline Taus
 |---- | ----------- |
 |Identificador | UC001 |
 |Atores | Principal: Cliente <br>Secundário: Gerente |
-|Sumário | Permitir que o ciente agende uma reserva no hotel para seu animal  |
+|Sumário | Permitir que o cliente agende uma reserva no hotel para seu animal  |
 |Complexidade | Baixa |
 |Pré-Condições | Formulário de agendamento deve ser exibido |
 |Pós-Condições | Informações de agendamento são armazenadas;<br>Gerente e cliente são notificados.  |
