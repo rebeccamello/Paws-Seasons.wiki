@@ -13,13 +13,13 @@ A Classe Usuário é a classe-mãe de todos os atores do sistema (cliente, geren
 
 
 ### Classe Cliente ###
-Classe-filha de Pessoa, portanto herda seus atributos.
+Classe-filha de Usuário, portanto herda seus atributos.
 
 ### Classe Gerente ###
-Classe-filha de Pessoa, portanto herda seus atributos.
+Classe-filha de Usuário, portanto herda seus atributos.
 
 ### Classe Cuidador ###
-Classe-filha de Pessoa, portanto herda seus atributos. Além disso, possui o atributo Turno:
+Classe-filha de Usuário, portanto herda seus atributos. Além disso, possui o atributo Turno:
 
 ![](https://i.imgur.com/vrvIBd2.png)
 
