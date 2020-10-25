@@ -1,6 +1,6 @@
 ## Diagrama ##
 
-![](https://i.imgur.com/dWJaW4l.png)
+![](https://i.imgur.com/Nkgd5Gj.png)
 
 ------------------------------------
 
