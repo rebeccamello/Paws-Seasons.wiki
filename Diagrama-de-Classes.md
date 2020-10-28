@@ -1,25 +1,25 @@
 ## Diagrama ##
 
-![](https://i.imgur.com/Nkgd5Gj.png)
+![](https://i.imgur.com/2wEeBBI.png)
 
 ------------------------------------
 
 ## Dicionário ##
 
-### Classe Usuário ###
-A Classe Usuário é a classe-mãe de todos os atores do sistema (cliente, gerente, e cuidadores).
+### Classe Pessoa ###
+A Classe Pessoa é a classe-mãe de todos os atores do sistema (cliente, gerente, e cuidadores).
 
 ![](https://i.imgur.com/L9ipw6l.png)
 
 
 ### Classe Cliente ###
-Classe-filha de Usuário, portanto herda seus atributos.
+Classe-filha de Pessoa, portanto herda seus atributos.
 
 ### Classe Gerente ###
-Classe-filha de Usuário, portanto herda seus atributos.
+Classe-filha de Pessoa, portanto herda seus atributos.
 
 ### Classe Cuidador ###
-Classe-filha de Usuário, portanto herda seus atributos. Além disso, possui o atributo Turno:
+Classe-filha de Pessoa, portanto herda seus atributos. Além disso, possui o atributo Turno:
 
 ![](https://i.imgur.com/vrvIBd2.png)
 
