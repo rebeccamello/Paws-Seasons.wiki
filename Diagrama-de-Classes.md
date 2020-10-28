@@ -9,7 +9,7 @@
 ### Classe Pessoa ###
 A Classe Pessoa é a classe-mãe de todos os atores do sistema (cliente, gerente, e cuidadores).
 
-![](https://imgur.com/DAn9ivZ.png)
+![](https://i.imgur.com/BlrTQ5t.png)
 
 
 ### Classe Cliente ###
