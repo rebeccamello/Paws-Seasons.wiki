@@ -1,6 +1,6 @@
 ## Diagrama ##
 
-![](https://i.imgur.com/2wEeBBI.png)
+![](https://i.imgur.com/6ek68EX.png)
 
 ------------------------------------
 
@@ -24,12 +24,12 @@ Classe-filha de Pessoa, portanto herda seus atributos. Além disso, possui o atr
 ![](https://i.imgur.com/vrvIBd2.png)
 
 ### Classe Pagamento ###
-Essa classe contém atributos referentes ao pagamento que o cliente deverá fazer de acordo com informações do período da estadia do seu agendamento e do animal atrelado a ele. Esse pagamento será confirmado pelo ator Gerente.
+Essa classe contém atributos referentes ao pagamento que o cliente deverá fazer de acordo com informações do período da estadia do seu agendamento e do animal atrelado a ele. 
 
 ![](https://i.imgur.com/krEqIF4.png)
 
 ### Classe Reembolso ###
-Classe a que se refere ao valor que, se aprovado pelo sistema, será reembolsado ao cliente em caso de cancelamento do agendamento.
+Classe a que se refere ao valor que, se aprovado pelo sistema, será reembolsado em caso de cancelamento do agendamento.
 
 ![](https://i.imgur.com/3BqHGQf.png)
 
