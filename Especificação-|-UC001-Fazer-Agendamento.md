@@ -1,4 +1,4 @@
-Especificação do processo de Agendamento
+Especificação do processo de Fazer Agendamento
 
 Aluna: Caroline Taus
 
@@ -7,9 +7,9 @@ Aluna: Caroline Taus
 
 ----------
 
-### Casos de Solicitação de Agendamento - Visão do cliente ###
+### Casos de Solicitação de Fazer Agendamento - Visão do cliente ###
 
-|     | Agendamento |
+|     | Fazer Agendamento |
 |---- | ----------- |
 |Identificador | UC001 |
 |Atores | Principal: Cliente <br>Secundário: Gerente |
@@ -28,7 +28,8 @@ Aluna: Caroline Taus
 |Ações do Ator | Ações do Sistema |
 |---- | ----------- |
 |1- Cliente providencia informações sobre seu animal; | 2- Sistema exibe datas e horários disponíveis; |
-|3- Cliente escolhe período de estadia (data e horário de início e fim); | 4- Sistema armazena informações de agendamento;<br>5- Sistema notifica gerente do agendamento; <br>6- Sistema notifica cliente do sucesso do agendamento. |
+|3- Cliente escolhe período de estadia (data e horário de início e fim); | 4 - Sistema exibe valor a ser pago;
+|5- Cliente realiza o pagamento; | 6- Sistema armazena informações de agendamento;<br>7- Sistema notifica gerente do agendamento; <br>8- Sistema notifica cliente do sucesso do agendamento. |
 
 
 ----------
