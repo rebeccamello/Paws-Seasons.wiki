@@ -12,6 +12,8 @@ Nessa página, ele verá uma lista de agendamentos, podendo visualizar suas info
 
 ![](https://i.imgur.com/2POymOM.png)
 
+--------------
+
 ### Todos os agendamentos ###
 
 Entrando em Todos os agendamentos, o gerente poderá ver a lista de todos os agendamentos feitos pelos clientes, acessando suas informações, e ter a opção de modificar o(s) seu(s) cuidador(es).
