@@ -40,8 +40,7 @@ Aluna: Nathalia Papst
 
 | Ações do Ator | Ações do Sistema |
 |---------------|------------------|
-|               | 4 - Sistema pergunta ao cuidador se ele deseja cancelar sua presença em um agendamento |
-| 5 - Solicita o cancelamento |    |
+| 4 - Cuidador solicita o cancelamento | 5 - Sistema notifica o gerente |
 <br>
 
 -----------------
