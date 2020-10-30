@@ -7,7 +7,7 @@
 ## Dicionário ##
 
 ### Classe Pessoa ###
-A Classe Pessoa é a classe-mãe de todos os atores do sistema (cliente, gerente, e cuidadores).
+A Classe Pessoa é a classe-mãe abstrata de todos os atores do sistema (cliente, gerente, e cuidadores).
 
 ![](https://i.imgur.com/BlrTQ5t.png)
 
