@@ -3,7 +3,7 @@ Especificação do processo de Fazer Agendamento
 Aluna: Caroline Taus
 
 
-![](https://i.imgur.com/0noh6tw.jpg)
+![](https://i.imgur.com/6QzkSWj.jpg)
 
 ----------
 
