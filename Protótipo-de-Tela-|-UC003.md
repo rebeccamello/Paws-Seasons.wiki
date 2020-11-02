@@ -14,7 +14,7 @@ Nesta página ele pode ordenar seus agendamentos da forma que preferir.
 ------------------
 
 ### Mais informações de um agendamento/Cancelamento de um agendamento ###
-Caso o cuidador queira saber mais informações de um agendamento ele deve clicar nele. Depois de ter clicado ele ter]a duas opções, apenas consultar as informações deste agendamento, ou cancelá-lo no botão do lado inferior direito da página.
+Caso o cuidador queira saber mais informações de um agendamento ele deve clicar nele. Depois de ter clicado ele terá duas opções, apenas consultar as informações deste agendamento, ou cancelá-lo no botão do lado inferior direito da página.
 <br><br>
 
 ![](https://imgur.com/EBxrfFz.png)
