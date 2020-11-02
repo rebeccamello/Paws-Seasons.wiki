@@ -8,7 +8,7 @@ Na navbar do cliente, ele tem a opção de realizar um novo agendamento.
 ### Formulário de Agendamento ###
 O primeiro passo para realizar um agendamento é o preenchimento de um formulário com informações sobre o animal e sobre a data e horário de início e fim da reserva. 
 
-![](https://i.imgur.com/5arYroe.jpg) 
+![](https://i.imgur.com/rUZAN2K.png) 
 
 ----------------------------------------
 
