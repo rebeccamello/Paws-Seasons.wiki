@@ -8,7 +8,7 @@ Na navbar do gerente, ele tem a opção de acessar os novos agendamentos feitos 
 ### Novos Agendamentos ###
 Entrando em Novos agendamentos, poderá ver os agendamentos feitos mais recentemente e que devem ainda receber um cuidador responsável.
 
-Nessa página, ele verá uma lista de agendamentos, podendo visualizar suas informações e a opção de "Adicionar cuidador" para atribuir novo(s) cuidador(es). Ao adicionar, tal agendamento é removido dessa página e exibido na lista de todos os agendamentos.
+Nessa página, ele verá uma lista de agendamentos, podendo visualizar suas informações e a opção de "Atribuir cuidador", em que mostra a todos os cuidadores disponíveis para tal agendamento. Ao atribuir, ele é removido dessa página e exibido na lista de todos os agendamentos.
 
 ![](https://i.imgur.com/2POymOM.png)
 
