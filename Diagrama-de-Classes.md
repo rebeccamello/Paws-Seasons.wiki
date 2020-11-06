@@ -41,4 +41,4 @@ Classe com as informações de período da estadia do animal e o valor que tal e
 ### Classe Animal ###
 Essa classe guarda informações necessárias para a cobrança da estadia e para o devido cuidado do animal de determinado cliente.
 
-![](https://i.imgur.com/azP4Bfy.png)
+![](https://i.imgur.com/fYYEivI.png)
