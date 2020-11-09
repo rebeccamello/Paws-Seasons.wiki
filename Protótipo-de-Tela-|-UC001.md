@@ -15,7 +15,7 @@ O primeiro passo para realizar um agendamento é o preenchimento de um formulár
 ### Pagamento ###
 Em seguida, o sistema exibe o valor da estadia e o cliente deve inserir as informações de pagamento.
 
-![](https://i.imgur.com/GyqHOoF.png)
+![](https://i.imgur.com/nGrnYOD.png)
 
 ---------------------------------------
 
