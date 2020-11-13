@@ -24,3 +24,6 @@
 * [Protótipo de Tela | UC002](https://github.com/rebeccamello/Paws-Seasons/wiki/Prot%C3%B3tipo-de-Tela-%7C-UC002)
 * [Protótipo de Tela | UC003](https://github.com/rebeccamello/Paws-Seasons/wiki/Prot%C3%B3tipo-de-Tela-%7C-UC003)
 
+**Diagramas de Sequência**
+
+* [Diagrama de Sequência | UC002](https://github.com/rebeccamello/Paws-Seasons/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC002)
