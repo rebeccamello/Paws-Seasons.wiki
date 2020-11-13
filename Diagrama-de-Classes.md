@@ -1,4 +1,4 @@
-## Diagrama ##
+## Diagrama de Classe de Domínio##
 
 ![](https://i.imgur.com/Cx9KRGi.png)
 
