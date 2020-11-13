@@ -16,7 +16,7 @@ Aluna: Nathalia Papst
 | Atores | Principal: Cuidador <br> Secundário: Gerente |
 | Sumário | Permitir que o cuidador consulte suas informações e escolher se deseja cancelar alguma ou não |
 | Complexidade | Média |
-| Pré-Condições | Cuidador deve estar atribuído a ao menos um agendamento |
+| Pré-Condições | Cuidador deve estar logado em sua conta. <br>Cuidador deve estar atribuído a ao menos um agendamento |
 | Pós-Condições | Cuidador verificou suas atribuições ou Cancelou sua atribuição a um agendamento <br> Gerente é notificado |
 | Pontos de Inclusão | Não há |
 | Pontos de Extensão | Não há |
