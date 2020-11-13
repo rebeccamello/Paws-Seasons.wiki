@@ -1,0 +1,18 @@
+Aluna: Rebecca Mello dos Santos
+
+TIA: 31911161
+
+##  Controlar Agendamentos
+
+
+###  Diagrama de Sequência Inicial
+
+Passo a passo:
+* 1 - Gerente solicita acesso a lista de agendamentos
+* 2 - Sistema exibe lista de agendamentos
+* 3 - Gerente seleciona um agendamento
+* 4 - Sistema exibe informações do agendamento (informações do animal, do cliente, data/hora e cuidador)
+* 5 - Gerente requisita a atribuição/modificação do(s) cuidador(es) do agendamento
+* 6 - Sistema faz as mudanças de informações 
+
+![](https://i.imgur.com/7GP7KAK.png)
