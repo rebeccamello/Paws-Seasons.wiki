@@ -26,6 +26,7 @@
 
 **Diagramas de Sequência**
 
+* [Diagrama de Sequência | UC001](https://github.com/rebeccamello/Paws-Seasons/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC001)
 * [Diagrama de Sequência | UC002](https://github.com/rebeccamello/Paws-Seasons/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC002)
 * [Diagrama de Sequência | UC003](https://github.com/rebeccamello/Paws-Seasons/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC003)
 
