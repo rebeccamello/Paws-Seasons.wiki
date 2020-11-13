@@ -14,4 +14,4 @@ Passo a passo:
 * 5 - Cliente realiza pagamento
 * 6 - Sistema notifica cliente do sucesso do seu agendamento
 
-![](https://i.imgur.com/nfOWN6t.png)
+![](https://i.imgur.com/KWqasiJ.png)
