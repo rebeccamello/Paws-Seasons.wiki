@@ -17,5 +17,4 @@ Passo a passo:
 * 7 - Gerente atribui/modifica o(s) cuidador(es) para o agendamento
 * 6 - Sistema mostra o agendamento com as mudanças de informações  
 
-
-![](https://i.imgur.com/KOGO9qF.png)
+![](https://i.imgur.com/dc7cRF7.png)
