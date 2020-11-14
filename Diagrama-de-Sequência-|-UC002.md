@@ -12,7 +12,10 @@ Passo a passo:
 * 2 - Sistema exibe lista de agendamentos
 * 3 - Gerente seleciona um agendamento
 * 4 - Sistema exibe informações do agendamento (informações do animal, do cliente, data/hora e cuidador)
-* 5 - Gerente requisita a atribuição/modificação do(s) cuidador(es) do agendamento
-* 6 - Sistema faz as mudanças de informações 
+* 5 - Gerente solicita a atribuição/modificação do(s) cuidador(es) do agendamento
+* 6 - Sistema exibe lista de cuidadores disponíveis 
+* 7 - Gerente atribui/modifica o(s) cuidador(es) para o agendamento
+* 6 - Sistema mostra o agendamento com as mudanças de informações  
 
-![](https://i.imgur.com/7GP7KAK.png)
+
+![](https://i.imgur.com/ZnzYhum.png)
