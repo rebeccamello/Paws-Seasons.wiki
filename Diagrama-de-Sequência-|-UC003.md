@@ -19,18 +19,18 @@ Passo a passo:
 
 ### Diagrama de Sequência Completo - Fluxo Principal
 
-![](https://imgur.com/mxzYSvo.png)
+![](https://imgur.com/NIKQEeH.png)
 
 -------------
 
 ### Diagrama de Sequência Completo - Fluxo Alternativo
 
-![](https://imgur.com/x5YzEMS.png)
+![](https://imgur.com/mQfrAaA.png)
 
 --------------
 
 ### Diagrama de Classes de Projeto
 
-![](https://imgur.com/xanCM57.png)
+![](https://imgur.com/FWiitSW.png)
 
 --------------
