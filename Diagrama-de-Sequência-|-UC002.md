@@ -18,3 +18,13 @@ Passo a passo:
 * 8 - Sistema mostra o agendamento com as mudanças de informações  
 
 ![](https://i.imgur.com/dc7cRF7.png)
+
+
+###  Diagrama de Sequência Completo
+
+![](https://i.imgur.com/a27R12C.png)
+
+### Diagrama de Classes de Projeto
+
+![](https://i.imgur.com/rWgxrkP.png)
+
