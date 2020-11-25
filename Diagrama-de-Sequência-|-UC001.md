@@ -15,3 +15,15 @@ Passo a passo:
 * 6 - Sistema notifica cliente do sucesso do seu agendamento
 
 ![](https://i.imgur.com/Htr4lxF.png)
+
+--------------------
+
+### Diagrama de Sequência Completo ### 
+
+![](https://i.imgur.com/5J0CwDg.jpg)
+
+-----------------------------
+
+### Diagrama de Classes de Projeto ### 
+
+![](https://i.imgur.com/Rx1EqdN.jpg)
