@@ -14,3 +14,23 @@ Passo a passo:
 * 4 - Sistema exibe as informações do agendamento solicitado
 
 ![](https://i.imgur.com/LeAWplC.png)
+
+-------------
+
+### Diagrama de Sequência Completo - Fluxo Principal
+
+![](https://imgur.com/mxzYSvo.png)
+
+-------------
+
+### Diagrama de Sequência Completo - Fluxo Alternativo
+
+![](https://imgur.com/x5YzEMS.png)
+
+--------------
+
+### Diagrama de Classes de Projeto
+
+![](https://imgur.com/xanCM57.png)
+
+--------------
