@@ -19,10 +19,13 @@ Passo a passo:
 
 ![](https://i.imgur.com/dc7cRF7.png)
 
+--------------
 
 ###  Diagrama de Sequência Completo
 
 ![](https://i.imgur.com/a27R12C.png)
+
+-------------
 
 ### Diagrama de Classes de Projeto
 
