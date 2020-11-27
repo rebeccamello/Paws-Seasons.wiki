@@ -26,12 +26,12 @@ Passo a passo:
 
 ### Diagrama de Sequência Completo - Fluxo Alternativo
 
-![](https://imgur.com/mQfrAaA.png)
+![](https://imgur.com/aJW7USe.png)
 
 --------------
 
 ### Diagrama de Classes de Projeto
 
-![](https://imgur.com/FWiitSW.png)
+![](https://imgur.com/Z1cwEBL.png)
 
 --------------
