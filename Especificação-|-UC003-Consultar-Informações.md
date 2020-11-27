@@ -3,7 +3,7 @@ Especificação do processo de Consultar Informações
 Aluna: Nathalia Papst
 <br><br>
 
-![](https://imgur.com/pnJZdFA.png)
+![](https://imgur.com/mCWOUgD.png)
 
 ------------
 
