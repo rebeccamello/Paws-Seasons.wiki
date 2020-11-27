@@ -20,10 +20,10 @@ Passo a passo:
 
 ### Diagrama de Sequência Completo ### 
 
-![](https://i.imgur.com/5J0CwDg.jpg)
+![](https://i.imgur.com/wbFXVNk.jpg)
 
 -----------------------------
 
 ### Diagrama de Classes de Projeto ### 
 
-![](https://i.imgur.com/Rx1EqdN.jpg)
+![](https://i.imgur.com/fb3FPvi.jpg)
