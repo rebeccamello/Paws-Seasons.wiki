@@ -31,16 +31,17 @@ Aluna: Nathalia Papst
 |---------------|------------------|
 | 1 - Cuidador solicita a consulta de informações | 2 - Sistema exibe aos agendamento existentes |
 | 3 - Cuidador solicita informarções de um agendamento | 4 - Sistema exibe as informações do agendamento solicitado |  
+| 5 - Cuidador verifica suas informações |
 <br>
 
 -----------------
 
-### Fluxo Alternativo - Visão do Cuidador: Passo 3 - Cuidador verifica as informações dos seus agendamentos
+### Fluxo Alternativo - Visão do Cuidador: Passo 5 - Cuidador verifica suas informações
 <br>
 
 | Ações do Ator | Ações do Sistema |
 |---------------|------------------|
-| 4 - Cuidador solicita o cancelamento | 5 - Sistema notifica o gerente |
+| 6 - Cuidador solicita o cancelamento | 7 - Sistema notifica o gerente |
 <br>
 
 -----------------
