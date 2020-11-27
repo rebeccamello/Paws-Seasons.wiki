@@ -25,4 +25,4 @@ Especificação do processo de atribuição ou mudança de cuidador de determina
 
 | Ações do Ator| Ações do Sistema|
 |--|-----------------------|
-| 1 - Gerente consulta informações do agendamento <br> 2 - Gerente atribui ou modifica um cuidador ao agendamento| 3 - Sistema armazena informações <br> 4 - Sistema notifica o(s) cuidador(es) novo/antigo|
+| 1 - Gerente solicita acesso a lista de agendamentos <br> 3 - Gerente seleciona um agendamento <br> 5 - Gerente solicita a atribuição/modificação do(s) cuidador(es) do agendamento <br> 7 - Gerente atribui/modifica o(s) cuidador(es) para o agendamento| 2 - Sistema exibe lista de agendamentos <br> 4 - Sistema exibe informações do agendamento (informações do animal, do cliente, data/hora e cuidador) <br> 6 - Sistema exibe lista de cuidadores disponíveis <br> 8 - Sistema mostra o agendamento com as mudanças de informações|
