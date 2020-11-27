@@ -12,6 +12,7 @@ Passo a passo:
 * 2 - Sistema exibe os agendamentos existentes
 * 3 - Cuidador solicita informações de um agendamento 
 * 4 - Sistema exibe as informações do agendamento solicitado
+* 5 - Cuidador verifica suas informações
 
 ![](https://i.imgur.com/LeAWplC.png)
 
