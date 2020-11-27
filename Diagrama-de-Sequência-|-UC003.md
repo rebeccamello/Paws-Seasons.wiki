@@ -19,7 +19,7 @@ Passo a passo:
 
 ### Diagrama de Sequência Completo - Fluxo Principal
 
-![](https://imgur.com/NIKQEeH.png)
+![](https://imgur.com/thNXwhq.png)
 
 -------------
 
