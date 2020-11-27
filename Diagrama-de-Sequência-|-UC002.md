@@ -23,11 +23,11 @@ Passo a passo:
 
 ###  Diagrama de Sequência Completo
 
-![](https://i.imgur.com/a27R12C.png)
+![](https://i.imgur.com/gkIQxyM.png)
 
 -------------
 
 ### Diagrama de Classes de Projeto
 
-![](https://i.imgur.com/rWgxrkP.png)
+![](https://i.imgur.com/wDA0So0.png)
 
