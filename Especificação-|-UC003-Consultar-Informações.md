@@ -29,8 +29,8 @@ Aluna: Nathalia Papst
 
 | Ações do Ator | Ações do Sistema |
 |---------------|------------------|
-| 1 - Cuidador solicita a consulta de informações | 2 - Sistema exibe as informações solicitadas |
-| 3 - Cuidador verifica as informações dos seus agendamentos |   
+| 1 - Cuidador solicita a consulta de informações | 2 - Sistema exibe aos agendamento existentes |
+| 3 - Cuidador solicita informarções de um agendamento | 4 - Sistema exibe as informações do agendamento solicitado |  
 <br>
 
 -----------------
