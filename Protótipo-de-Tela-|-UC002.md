@@ -25,3 +25,7 @@ Entrando em Todos os agendamentos, o gerente poderá ver a lista de todos os age
 Ao clicar em "Modificar cuidador", ele poderá ver todos os cuidadores já atribuídos anteriormente e a opção de adicionar novos e/ou trocá-los.
 
 ![](https://i.imgur.com/q7HQB3H.png)
+
+Ao salvar, o gerente já consegue visualizar o agendamento com suas mudanças.
+
+![](https://i.imgur.com/eIq08g2.png)
