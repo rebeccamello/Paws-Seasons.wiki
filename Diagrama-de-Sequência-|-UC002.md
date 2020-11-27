@@ -10,7 +10,7 @@ TIA: 31911161
 Passo a passo:
 * 1 - Gerente solicita acesso a lista de agendamentos
 * 2 - Sistema exibe lista de agendamentos
-* 3 - Gerente seleciona um agendamento
+* 3 - Gerente solicita mais detalhes do agendamento
 * 4 - Sistema exibe informações do agendamento (informações do animal, do cliente, data/hora e cuidador)
 * 5 - Gerente solicita a atribuição/modificação do(s) cuidador(es) do agendamento
 * 6 - Sistema exibe lista de cuidadores disponíveis 
