@@ -4,7 +4,7 @@ TIA: 31911161
 
 Especificação do processo de atribuição ou mudança de cuidador de determinado agendamento.
 
-![](https://i.imgur.com/xCY0DQY.png)
+![](https://i.imgur.com/9S1syBk.png)
 
 ------------
 ## Casos de Controlar Agendamentos - Visão do gerente
